@@ -1,0 +1,63 @@
+/* Remove default browser spacing */
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* Full screen overlay */
+.loader-overlay {
+  position: fixed;
+  inset: 0; /* shorthand for top, right, bottom, left */
+  background: rgba(255, 255, 255, 0.85);
+  z-index: 9999;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Center content properly */
+.loader-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Loader size (mobile first) */
+.lottie-loader {
+  width: 120px;
+  height: 120px;
+}
+
+/* Text styling */
+.loader-text {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #333;
+  text-align: center;
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+  .lottie-loader {
+    width: 160px;
+    height: 160px;
+  }
+
+  .loader-text {
+    font-size: 16px;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1200px) {
+  .lottie-loader {
+    width: 180px;
+    height: 180px;
+  }
+
+  .loader-text {
+    font-size: 18px;
+  }
+}

@@ -1,0 +1,12 @@
+<div *ngIf="isLoading$ | async" class="loader-overlay">
+  <div class="loader-content">
+    
+    <ng-lottie 
+      [options]="options" 
+      class="lottie-loader">
+    </ng-lottie>
+
+    <h5 class="loader-text">Loading, please wait...</h5>
+
+  </div>
+</div>

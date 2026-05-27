@@ -1,0 +1,178 @@
+/* =========================
+   BASE LAYOUT
+========================= */
+.container-fluid {
+  background: linear-gradient(to right bottom, rgb(239, 247, 255), #a8c5fc);
+}
+
+h2 {
+  font-weight: 550;
+  text-align: start;
+}
+
+hr {
+  color: rgb(50, 107, 173);
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+nav {
+  margin: 0;
+  padding: 0 1rem;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================
+   NAV ITEMS
+========================= */
+li {
+  list-style: none;
+  font-weight: 510;
+  margin-top: 1.5rem;
+  padding: 0.6rem 0.4rem;
+  border-radius: 1rem;
+  color: rgb(20, 86, 172);
+}
+
+li:hover {
+  background-color: white;
+}
+
+/* =========================
+   LINKS & ICONS
+========================= */
+a {
+  color: rgb(20, 86, 172);
+  text-decoration: none;
+}
+
+a:hover {
+  background-color: white;
+}
+
+i {
+  margin-right: 10px;
+  width: 1.3rem;
+  text-align: center;
+}
+
+/* =========================
+   ACTIVE STATE
+========================= */
+.active li {
+  background-color: white;
+  color: rgb(20, 86, 172);
+}
+
+/* =========================
+   TOGGLE BUTTON
+========================= */
+.toggle {
+  padding-right: 10px;
+  display: none;
+}
+
+/* =========================
+   TABLET (<= 992px)
+========================= */
+@media screen and (max-width: 992px) {
+  li i {
+    display: none;
+  }
+
+  hr {
+    display: none;
+  }
+
+  .toggle {
+    display: block;
+  }
+
+  .toggle i {
+    font-size: 2rem;
+    margin-right: 19px;
+  }
+
+  /* COLLAPSE MENU */
+  #toggle-content {
+    opacity: 0;
+    height: 0;
+    overflow: hidden;
+    transition:
+      opacity 0.3s ease,
+      height 0.3s ease;
+  }
+
+  #toggle-content.visible {
+    opacity: 1;
+    height: 500px;
+  }
+
+  li {
+    margin: 5px 15px;
+    text-align: center;
+  }
+
+  .active li {
+    border-radius: 0;
+    padding-left: 20px;
+    text-align: center;
+    margin: 0;
+  }
+}
+
+/* =========================
+   MOBILE (<= 768px)
+========================= */
+@media screen and (max-width: 768px) {
+  nav {
+    background: linear-gradient(
+      to right bottom,
+      rgb(2, 80, 153),
+      rgb(8, 123, 231)
+    );
+  }
+
+  /* TEXT COLOR FIX */
+  li,
+  a {
+    color: white;
+  }
+
+  li:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+  }
+
+  /* ACTIVE */
+  .active li {
+    background-color: white;
+    color: rgb(20, 86, 172);
+  }
+
+  .container {
+    width: 100%;
+  }
+
+  li {
+    display: flex;
+    justify-content: center;   /* horizontal center */
+    align-items: center;       /* vertical center */
+    text-align: center;
+  }
+
+  li:hover {
+    border-radius: 50%;
+  }
+
+  .active {
+    padding: 0.4rem 0.1rem;
+    border-radius: 50%;
+    text-align: center;
+  }
+}
